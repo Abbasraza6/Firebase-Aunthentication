@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="auth-page">
+    <div class="auth-card">
+        <p class="subtitle">Please enter your details</p>
+        <h2>Create an account</h2>
+
+        <form id="register-form">
+            <div class="input-group">
+                <input type="email" id="reg-email" placeholder="Email address" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="reg-password" placeholder="Password" minlength="6" required>
+            </div>
+            <div>
+                <button type="submit" id="createUser-btn" class="primary-btn">Register</button>
+            </div>
+        </form>
+
+        <p id="error-msg"></p>
+        <p class="switch-link">Already have an account? <a href="./index.html">Login</a></p>
+    </div>
+
+    <script type="module" src="./register.js"></script>
+</body>
+
+</html>

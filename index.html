@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="auth-page">
+    <div class="auth-card">
+        <p class="subtitle">Please enter your details</p>
+        <h2>Login Page</h2>
+
+        <form id="login-form">
+            <div class="input-group">
+                <input type="email" id="login-email" placeholder="Email address" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="login-password" placeholder="Password" required>
+            </div>
+            <div>
+                <button type="submit" id="siginUser-btn" class="primary-btn">Login</button>
+            </div>
+        </form>
+
+        <button type="button" id="siginGoogle-btn">
+            <span class="g-icon">G</span>
+            <span>Login with Google</span>
+        </button>
+
+        <p id="error-msg"></p>
+        <p class="switch-link">Don't have an account? <a href="./register.html">Go to register</a></p>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+</body>
+
+</html>
